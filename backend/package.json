@@ -23,7 +23,7 @@
     "handlebars": "^4.7.7",
     "ioredis": "^4.17.3",
     "jsonwebtoken": "^9.0.0",
-    "mongodb": "^3.6.10",
+    "mongodb": "^7.9.0",
     "multer": "^2.5.0",
     "nodemailer": "^10.1.4",
     "pg": "^8.2.1",
